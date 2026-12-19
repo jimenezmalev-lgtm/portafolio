@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio académico de Sergio Mauricio Salvatierra Jiménez, estudiante de Ingeniería de Sistemas Informáticos.">
+  <title>Sergio Salvatierra | Portafolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="barra">
+    <a class="logo" href="#inicio">SS</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">&#9776;</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero">
+      <p class="etiqueta">Ingeniería de Sistemas Informáticos</p>
+      <h1>Hola, soy Sergio Salvatierra</h1>
+      <p class="lead">Estudio en la Universidad Privada del Valle, sede Trinidad. Aquí reúno los proyectos que voy construyendo en la carrera.</p>
+      <a class="boton" href="#proyectos">Ver proyectos</a>
+    </section>
+
+    <section id="sobre-mi" class="seccion">
+      <h2>Sobre mí</h2>
+      <p>Me interesa la programación, la electrónica y las redes. Aprendo haciendo prácticas pequeñas y documentando cada paso para poder repetirlas y mejorarlas.</p>
+    </section>
+
+    <section id="proyectos" class="seccion">
+      <h2>Proyectos</h2>
+      <div class="filtros" role="group" aria-label="Filtrar proyectos">
+        <button class="filtro activo" data-filtro="todos">Todos</button>
+        <button class="filtro" data-filtro="cpp">C++</button>
+        <button class="filtro" data-filtro="electronica">Electrónica</button>
+        <button class="filtro" data-filtro="web">Web</button>
+      </div>
+      <div class="tarjetas">
+        <article class="tarjeta" data-categoria="cpp">
+          <h3>Ordenamiento por selección</h3>
+          <p>Programa en C++ que ordena un arreglo de enteros aplicando buenas prácticas de código.</p>
+          <span class="chip">C++</span>
+        </article>
+        <article class="tarjeta" data-categoria="cpp">
+          <h3>Calculadora de IMC con Qt</h3>
+          <p>Aplicación con interfaz gráfica hecha con Qt Designer y C++.</p>
+          <span class="chip">C++ / Qt</span>
+        </article>
+        <article class="tarjeta" data-categoria="electronica">
+          <h3>Calculadora lógica con Arduino</h3>
+          <p>Circuito que evalúa AND, OR, XOR e implicación con pulsadores y LED.</p>
+          <span class="chip">Arduino</span>
+        </article>
+        <article class="tarjeta" data-categoria="web">
+          <h3>Este portafolio</h3>
+          <p>Sitio responsivo con HTML5, CSS3 y JavaScript, publicado en GitHub Pages.</p>
+          <span class="chip">Web</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="habilidades" class="seccion">
+      <h2>Habilidades</h2>
+      <ul class="habilidades">
+        <li>C++</li><li>HTML5 y CSS3</li><li>JavaScript</li><li>Git y GitHub</li><li>Linux (Ubuntu Server)</li><li>Arduino</li>
+      </ul>
+    </section>
+
+    <section id="contacto" class="seccion">
+      <h2>Contacto</h2>
+      <form id="formContacto" novalidate>
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+        <small class="error" id="errNombre"></small>
+
+        <label for="correo">Correo electrónico</label>
+        <input id="correo" name="correo" type="email" autocomplete="email" required>
+        <small class="error" id="errCorreo"></small>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+        <small class="error" id="errMensaje"></small>
+
+        <button class="boton" type="submit">Enviar</button>
+        <p id="estado" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>&copy; 2026 Sergio Salvatierra · Universidad Privada del Valle</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
